@@ -1,0 +1,12 @@
+[project]
+name = "lc-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.17",
+    "langchain-chroma>=1.1.0",
+    "langchain-openrouter>=0.2.3",
+    "rich>=15.0.0",
+]
